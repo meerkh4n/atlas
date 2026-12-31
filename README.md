@@ -1,4 +1,4 @@
-# Last Letter
+# Atlas
 
 **Play it live:** https://last-letter-ebon.vercel.app
 
